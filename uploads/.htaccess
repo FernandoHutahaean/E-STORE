@@ -1,0 +1,5 @@
+# Disable script execution inside uploads directory
+<FilesMatch "\.(php|php\d|phtml|phar|cgi|pl|py|jsp|asp|sh)$">
+    Require all denied
+</FilesMatch>
+Options -Indexes
